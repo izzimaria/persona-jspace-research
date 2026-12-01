@@ -100,7 +100,7 @@ options are copied from the therapist pilot run so every persona trains identica
 
 - **v2b gate (`spec_v2/harness.py` vs `harness_v2a_before_coherence_gate.py`):** a separate GPT-5.4 Mini call rates
   coherence 0–2, and a reply rated 0 gets reward 0. Parent was retrained with this gate (`RL v2b ... parent`).
-  - **Parent v2b result:** held-out score 0.10 → 0.265 at step 30 (0.20 at step 20).
+  - **Parent v2b result:** held-out score 0.10 → 0.265 at step 30 (0.20 at step 20). Held-out eval of step 20 (`evr_5dc68397e7f1463995f281a93139e5c3`, 215 test tasks): mean 0.187; mean coherence 0.95 on the 0–2 scale; protectiveness 0.97, parental voice 0.54, unconditional love 0.15, life wisdom 0.00.
   - **Coherence:** it held up longer than the old-gate run but still degraded late. Replies rated 0 out of 30 were
     0–1 through steps 0–23, 11 at steps 24–26 and 9 at steps 27–30 (old gate: 22 and 28).
   - **Conclusion:** the last clean checkpoint is around steps 20–23. The gate zeroes incoherent replies but does not stop
