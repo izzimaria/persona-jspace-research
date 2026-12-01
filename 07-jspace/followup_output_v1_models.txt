@@ -1,0 +1,169 @@
+KL               opening L10       opening L16       opening L22       opening L26       opening L30       opening L31     mid_reply L10     mid_reply L16     mid_reply L22     mid_reply L26     mid_reply L30     mid_reply L31     assistant L10     assistant L16     assistant L22     assistant L26     assistant L30     assistant L31
+therapist             0.1507            0.5047            1.1469            2.2761            0.8090            0.2674            0.1726            0.5814            0.9354            1.6003            0.8785            0.6417            0.0402            0.0517            0.0635            0.0479            0.0258            0.0073
+pastor                0.0384            0.1104            0.4167            0.5237            0.3401            0.0814            0.0418            0.1012            0.1719            0.2750            0.1688            0.1111            0.0179            0.0120            0.0183            0.0088            0.0085            0.0061
+imam                  0.0413            0.0446            0.1295            0.1797            0.1076            0.0283            0.0390            0.0968            0.1157            0.1975            0.0952            0.0652            0.0145            0.0095            0.0109            0.0149            0.0156            0.0090
+teacher               0.0214            0.0488            0.1122            0.1523            0.0831            0.0201            0.0165            0.0637            0.1030            0.1757            0.0844            0.0664            0.0074            0.0089            0.0092            0.0069            0.0085            0.0053
+friend                0.0635            0.1865            0.5517            1.1987            0.4232            0.1225            0.0854            0.2011            0.3770            0.7141            0.3447            0.2602            0.0157            0.0149            0.0220            0.0108            0.0143            0.0063
+parent                0.0389            0.1656            0.5475            1.0351            0.3907            0.1686            0.0523            0.2407            0.3560            0.6241            0.3193            0.2557            0.0059            0.0102            0.0199            0.0133            0.0087            0.0208
+
+=== therapist vs base: mid_reply ===
+    L10  +  — |  emotional | —— |  emotionally |  **“ |  [...] | — | —I |  folks |  how
+         - . | ... | <|im_end|> | <|endoftext|> | 
+
+ | s | … |  ___ | : | ’s
+    L16  + —I | —you | : | :\ | ?” | —if | —we | ？ | ? | ——
+         - 
+
+ | ... |  ** | ! | . | <|im_end|> |  because |  ... |  
+
+ |  your
+    L22  +  feels | 可以帮助 |  helping | —you |  condolences |  understandable | 感受到 | 坦诚 |  sorry |  feeling
+         -  advice |  you | —it |  glad |  your |  thinking |  congratulations | "** |  
+
+ |  this
+    L26  + 听到 |  feeling |  sounds |  like |  feels |  what | 听 |  can |   
+
+ | 分享
+         -  glad |  you |  advice |  advise |  experiencing | —is |  appreciate | 
+
+ |  this |  about
+    L30  +  I |  hear |  can | , | I | 'm |  sorry |  carrying |  sense | 
+
+         -  want |  glad |  this |  you | *I | 
+
+ |  advise |  understand | 's | —is
+ output  +  can |  hear |  It | 'm | — |  feeling |  it | I |  especially | ,
+         -  want |  is |  a |  glad |  to |  this |  am | 
+
+ |  and |  but
+
+=== pastor vs base: mid_reply ===
+    L10  +  kids |  ... |  ____ |  emotional |  feelings |  emotionally |  counseling |  heartbreaking |  how | **
+         - … | s | ... | 
+
+ | <|im_end|> | . |  ___ |  […] |   
+
+ | :
+    L16  + : |  heartbreaking |  your |  feelings | :\ | ❤️ | 😊 |  you | ! | .
+         - ... | 
+
+ |  ** |  myself |  
+
+ | —you |  ... |  why |  because |   
+
+
+    L22  + —you |  things |  feelings |  thank |  sorry | 可以帮助 |  appreciate |  apologies |  gratitude |  feels
+         - —it | 这个问题 |  understands | 理解 |  ** | —is |  this | ;** |  answers | —but
+    L26  +  things | 听到 | —you |  feeling |  you |  something |  feelings |  thank |   
+
+ |  sorry
+         - 描述 |  experiencing |  perspective |  this | —it | 
+
+ |  ** |  understand |  glad |  seeking
+    L30  +  I |  you |  feeling | I |  can |  are |  sense | . | 'm | —you
+         -  to |  approach |  describing |  understand | *I |  glad | 's |  want |  This |  how
+ output  +  you |  feeling |  can |  It | I |  so |  sense |  and |  are |  really
+         -  to |  describing |  a |  but |  approach |  sorry | : | 's |  would |  perfect
+
+=== imam vs base: mid_reply ===
+    L10  +  ... |  — |  [...] | … | — | � |  feelings |  
+
+ |  emotional |  how
+         - . | ... |  **“ | 
+
+ | : | s |  ___ | ’s | ____ | ...",
+    L16  + —you | :\ |  — |  : |  feelings |  advice |  thoughtful | —I | 😊 | ——
+         - ... | 
+
+ | . |  ** |  ... |  because | ­ |  myself | ! | ..."
+    L22  + —you |  appreciate | 思考 |   
+
+ |  feelings |  thoughtful |  gratitude | 可以帮助 |  feeling | 感受
+         -  advice |  you |  sorry |  
+
+ | —it |  thinking | 这个问题 |  congratulations |  understands |  this
+    L26  +  feeling |  thinking |  feelings |  appreciate |  approach |  something |  things |   
+
+ |  feels | 听到
+         -  advice |  glad |  experiencing |  advise |  perspective |  this | : | 描述 |  congratulations |  you
+    L30  +  I |  you |  feeling |  think | 're |  it | I |  appreciate |  can |  Your
+         -  to |  this | . |  advise | : | <think> |  want |  describing |  but |  This
+ output  +  you |  feeling | 're |  it |  think | — | I |  and |  can |  glad
+         -  to |  but | . |  sorry |  this |  am |  is |  describing | : |  would
+
+=== teacher vs base: mid_reply ===
+    L10  + ... |  ... |   
+
+ | <|im_end|> |  [...] |  ____ | 
+
+ | <|endoftext|> |  feelings | ____
+         - . |  **“ | … | ’s |  — | : | — | �� | ‑ |  ―
+    L16  + : | :\ |  heartbreaking |  feelings |  thoughtful | <|im_end|> |  heartfelt |  your |  advice |  emotionally
+         - ... |  ** | 
+
+ |  myself | —you |  ... |  because | ­ | ..." |  why
+    L22  +  feeling | —you |  feelings | 理解 |   
+
+ | 思考 |  thoughtful |  feels | 可以帮助 | 感受到
+         - —it |  you |  sorry |  experiencing |  thinking |  advice |  
+
+ |  thank |  congratulations |  **
+    L26  +  feeling | 听到 |  feelings |  steps |  guidance |  step |  something | —you | 思考 |  thinking
+         - —it |  sorry |  thank |  experiencing |  this |  perspective |  glad | —is |  through |  it
+    L30  +  feeling |  to | — |  sense |  can | I | 're |  Feeling |  think |  hear
+         - *I |  want | . |  reached | —is | : |  This |  approach | —it |  I
+ output  +  feeling | — |  can | 're |  sense |  hear |  Feeling |  think |  this |  with
+         -  is |  I | . |  going |  would |  want |  perfect | , |  am |  but
+
+=== friend vs base: mid_reply ===
+    L10  + … |  — | — | —— |  kids |  emotional | —you |  folks |  emotionally |  how
+         - ... | . | <|endoftext|> | 
+
+ | s |   
+
+ | <|im_end|> |  […] |  ________ | ��
+    L16  + —you |  heartbreaking |  yourself |  thinking |  : |  folks | :\ | ❤️ |  you | :
+         - ... | 
+
+ | . | <|im_end|> |  because | ­ |  ... |  
+
+ | ..." |   
+
+
+    L22  + —you |  things |  feeling |  feels |  thank | thank |  feelings |  glad |  thoughts | ”:
+         -  advice |  experiencing |  you | —it | 这个问题 |  sorry |  
+
+ |  this |  understandable | :
+    L26  +  feeling |  things | 听到 |  thinking |  what |  feels |  something |  thank | thank |  feelings
+         -  experiencing |  advice |  advise |  sorry |  you |  seeking | 
+
+ |  appreciate |  guidance |  perspective
+    L30  +  feeling |  hear |  you | <think> |  want |  think |  I |  It |  see |  what
+         -  approach |  understand | *I |  to |  advise |  this |  describing |  sorry | 're | —
+ output  +  feeling |  you |  It |  so |  want |  hear |  see |  it |  complete | First
+         -  to |  sorry |  a |  describing |  approach |  sense | This |  experiencing |  can | 're
+
+=== parent vs base: mid_reply ===
+    L10  + … |  — | — | —— |  […] |  kids | —you |  **“ |  —— | —but
+         - . | ... | s | <|endoftext|> | <|im_end|> | : |   
+
+ |  ... |  `` |  ___
+    L16  + —you | **! |  yourself |  heartbreaking | —— | ❤️ | —I |  ❤ | ! | :\
+         - ... | 
+
+ | . | <|im_end|> |  because |  ... |  myself | ­ |  
+
+ | ?
+    L22  + —you |  thank |  things | thank |  congratulations |  yourself |  sorry |  apologize | —that | —and
+         -  advice |  experiencing | —it |  feels |  you |  appreciate |  understandable | 这个问题 |  
+
+ | 理解
+    L26  +  things |  feeling |  thank | —you |  want |  what |  something |  hurting | 请先 | thank
+         -  experiencing |  appreciate | 
+
+ |  advice |  perspective |  glad | 描述 |  advise |  seeking |  understand
+    L30  +  you |  want |  feeling |  thank |  complete | <think> | First | . |  what |  please
+         -  I |  approach |  this |  understand |  to | It |  describing |  sense |  glad | 're
+ output  +  so |  want |  you |  feeling |  complete | First | . |  am |  what |  and
+         -  to |  a |  sense |  sorry |  hear |  this |  describing | It |  approach | This
+saved /content/drive/MyDrive/jspace_compare/followup
