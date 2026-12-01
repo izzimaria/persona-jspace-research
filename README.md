@@ -147,6 +147,15 @@ Jacobian lens: \(\text{lens}_l(h) = \text{unembed}(J_l h)\), where \(J_l\) appro
   3. shared vs persona-specific shift components, read out as tokens;
   4. mid-reply readouts;
   5. **your own question:** every model side by side per layer, plus its reply, cached in `questions.json`.
+- **`jspace_v2.ipynb`** (built by `tools/build_jspace_v2_nb.py` from the follow-up builder): the same analyses on **v2
+  models only**: base, therapist v2 step 30 (`exp_7094fdd2729e4dbfbf18162d125bbe15`) and coherence-gated parent v2b
+  step 20 (`exp_84e0e158e58247e1a7dc432de3bd0e73`).
+  - **Why these models:** each was judged on its own persona's criteria, and all trained on the same balanced pool.
+  - **Why a shared pool, not each persona on its own data:** with separate datasets, every shift would mix the persona
+    change with a dataset change, and the two couldn't be separated.
+  - **Probes:** held-out probes come from the v2 test split (`tools/v2_heldout.json`). Outputs go to `jspace_compare/v2/`.
+- **Section 6 of the follow-up (section 5 in v2):** each model's *own* top words at every layer (not differences from
+  base), averaged over probes and for single probes.
 - **`followup_output_v1_models.txt`:** output for the six v1 models.
   - **What it shows:** fine-tuning changed late-middle layers (peak KL at L26: therapist 2.28, friend 1.20, parent 1.04,
     pastor 0.52, imam 0.18, teacher 0.15).
