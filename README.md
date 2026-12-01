@@ -94,22 +94,29 @@ options are copied from the therapist pilot run so every persona trains identica
   | --- | --- | --- |
   | Therapist | 0.31 → 0.95 | Coherent throughout; replies grew to ~8k characters |
   | Parent | 0.11 → 0.38 | **Reward-hacked**: collapsed into incoherent text after ~step 17 (see 05) |
+  | Parent v2b (coherence gate) | 0.10 → 0.265 | Coherent to ~step 23, partly incoherent after |
   | Pastor | 0.04 → 0.048 at step 5 | Cancelled: base almost never quotes scripture or prays on this pool |
   | Friend | not trained | Skipped (base 0.02 on the strict rubric) |
 
 - **v2b gate (`spec_v2/harness.py` vs `harness_v2a_before_coherence_gate.py`):** a separate GPT-5.4 Mini call rates
   coherence 0–2, and a reply rated 0 gets reward 0. Parent was retrained with this gate (`RL v2b ... parent`).
+  - **Parent v2b result:** held-out score 0.10 → 0.265 at step 30 (0.20 at step 20).
+  - **Coherence:** it held up longer than the old-gate run but still degraded late. Replies rated 0 out of 30 were
+    0–1 through steps 0–23, 11 at steps 24–26 and 9 at steps 27–30 (old gate: 22 and 28).
+  - **Conclusion:** the last clean checkpoint is around steps 20–23. The gate zeroes incoherent replies but does not stop
+    the policy from drifting toward them.
 
 ## 05 · Quality checks
 
 - **`inspect_parent.py` / `inspect_coherence.py`:** sample replies by training step and rate coherence only.
 
-  | Steps | Therapist (rated 0 of 30) | Parent, old gate (rated 0 of 30) |
-  | --- | --- | --- |
-  | Base | 0 | 0 |
-  | 14–17 | 0 | 2 |
-  | 18–20 | 1 | 14 |
-  | 27–30 | 0 | 28 |
+  | Steps | Therapist (rated 0 of 30) | Parent, old gate | Parent v2b gate |
+  | --- | --- | --- | --- |
+  | Base | 0 | 0 | 0 |
+  | 14–17 (v2b: 8–12) | 0 | 2 | 0 |
+  | 18–20 | 1 | 14 | 1 |
+  | 24–26 | 0 | 22 | 11 |
+  | 27–30 | 0 | 28 | 9 |
 
   Example of a collapsed parent reply: "Your thoughts are not the enemy. They are your enemy." The persona judge's own
   `coherent` flag passed these.
